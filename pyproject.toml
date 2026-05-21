@@ -1,0 +1,6 @@
+[project]
+name = "rallyrobot-portfolio"
+version = "0.1.0"
+description = "Portfolio site for the Rally Robopilot genetic-algorithm project"
+requires-python = ">=3.10"
+dependencies = ["mkdocs-material"]

@@ -1,0 +1,42 @@
+site_name: Rally Robopilot
+site_description: A genetic algorithm that learns to drive a rally car around a track
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: red
+      accent: red
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: red
+      accent: red
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - How the GA works: genetic-algorithm.md
+  - Results: results.md
+  - The neural network: neural-network.md
+  - Possible improvements: whats-next.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+repo_url: https://github.com/GDbateaux/RallyRobotPilot_2025
+repo_name: The code
